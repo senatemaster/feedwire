@@ -24,7 +24,7 @@ Keep the token private. Anyone with it controls your bot.
 
 Click this button:
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/tshego3/feedwire)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/senatemaster/feedwire)
 
 1. Sign in to Cloudflare, and connect your GitHub account when it asks.
 2. In **TELEGRAM_BOT_TOKEN**, paste the token from step 1.
